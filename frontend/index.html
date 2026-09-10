@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartHome AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            🏠 SmartHome<span>AI</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#prediction">Prediction</a>
+            <a href="#appliances">Appliances</a>
+            <a href="#about">About</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <p class="tag">MACHINE LEARNING • SMART ENERGY</p>
+
+            <h1>
+                Identify Your
+                <span>Home Appliances</span>
+                Using AI
+            </h1>
+
+            <p class="description">
+                Our machine learning system analyzes electrical
+                measurements such as voltage, current and power
+                to identify household appliances.
+            </p>
+
+            <a href="#prediction" class="primary-button">
+                Start Prediction →
+            </a>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <div class="circle">
+                ⚡
+            </div>
+
+            <h3>AI Appliance Detection</h3>
+
+            <p>
+                Machine learning powered appliance
+                identification system.
+            </p>
+
+            <div class="mini-stats">
+
+                <div>
+                    <strong>12</strong>
+                    <small>Appliances</small>
+                </div>
+
+                <div>
+                    <strong>95.41%</strong>
+                    <small>Accuracy</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Prediction Section -->
+    <section id="prediction" class="prediction">
+
+        <div class="section-heading">
+
+            <p class="tag">PREDICTION SYSTEM</p>
+
+            <h2>Appliance Prediction</h2>
+
+            <p>
+                Enter the electrical measurements to identify
+                the appliance.
+            </p>
+
+        </div>
+
+
+        <div class="prediction-container">
+
+            <!-- Input Card -->
+            <div class="card">
+
+                <h3>⚡ Electrical Measurements</h3>
+
+                <label>Aggregated Power (W)</label>
+
+                <input
+                    type="number"
+                    id="aggregatedPower"
+                    placeholder="Example: 3000"
+                >
+
+
+                <label>Voltage (V)</label>
+
+                <input
+                    type="number"
+                    id="voltage"
+                    placeholder="Example: 230"
+                >
+
+
+                <label>Current (A)</label>
+
+                <input
+                    type="number"
+                    id="current"
+                    placeholder="Example: 13"
+                >
+
+
+                <label>Power (W)</label>
+
+                <input
+                    type="number"
+                    id="power"
+                    placeholder="Example: 2900"
+                >
+
+
+                <button
+                    class="predict-button"
+                    onclick="predictAppliance()"
+                >
+                    🔍 Predict Appliance
+                </button>
+
+            </div>
+
+
+            <!-- Result Card -->
+            <div class="card result-card">
+
+                <p class="result-label">
+                    PREDICTION RESULT
+                </p>
+
+
+                <!-- Appliance Emoji -->
+                <div class="appliance-icon" id="applianceIcon">
+                    🔌
+                </div>
+
+
+                <h2 id="predictionResult">
+                    Ready to Predict
+                </h2>
+
+
+                <p id="predictionDescription">
+                    Enter electrical measurements and
+                    click the prediction button.
+                </p>
+
+
+                <div class="confidence">
+
+                    <span>Model Confidence</span>
+
+                    <strong id="confidenceResult">
+                        --
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Supported Appliances Section -->
+    <section id="appliances" class="appliances">
+
+        <div class="section-heading">
+
+            <p class="tag">SUPPORTED APPLIANCES</p>
+
+            <h2>What Can Our AI Identify?</h2>
+
+            <p>
+                Our trained machine learning model can classify
+                the following household appliances.
+            </p>
+
+        </div>
+
+
+        <div class="appliance-grid">
+
+            <div class="appliance-item">
+                📺
+                <span>TV</span>
+            </div>
+
+            <div class="appliance-item">
+                📡
+                <span>Microwave Oven</span>
+            </div>
+
+            <div class="appliance-item">
+                ❄️
+                <span>Refrigerator</span>
+            </div>
+
+            <div class="appliance-item">
+                🧹
+                <span>Vacuum Cleaner</span>
+            </div>
+
+            <div class="appliance-item">
+                ❄️
+                <span>6 Ton AC</span>
+            </div>
+
+            <div class="appliance-item">
+                🔥
+                <span>Iron</span>
+            </div>
+
+            <div class="appliance-item">
+                ☕
+                <span>Electric Kettle</span>
+            </div>
+
+            <div class="appliance-item">
+                💨
+                <span>Hair Dryer</span>
+            </div>
+
+            <div class="appliance-item">
+                🍞
+                <span>Toaster</span>
+            </div>
+
+            <div class="appliance-item">
+                🧺
+                <span>Washing Machine</span>
+            </div>
+
+            <div class="appliance-item">
+                ☕
+                <span>Coffee Machine</span>
+            </div>
+
+            <div class="appliance-item">
+                🖥️
+                <span>Desktop Computer</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+
+        <div class="section-heading">
+
+            <p class="tag">ABOUT THE PROJECT</p>
+
+            <h2>How Does It Work?</h2>
+
+        </div>
+
+
+        <div class="steps">
+
+            <div class="step">
+
+                <div>01</div>
+
+                <h3>Electrical Data</h3>
+
+                <p>
+                    Voltage, current and power measurements
+                    are provided to the system.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div>02</div>
+
+                <h3>Machine Learning</h3>
+
+                <p>
+                    The trained Decision Tree model analyzes
+                    the electrical pattern.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div>03</div>
+
+                <h3>Appliance Detection</h3>
+
+                <p>
+                    The system predicts the most likely
+                    household appliance.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>🏠 SmartHomeAI</h3>
+
+        <p>
+            Smart Home Appliance Classification using Machine Learning
+        </p>
+
+        <p class="copyright">
+            B.Tech CSE Project
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
